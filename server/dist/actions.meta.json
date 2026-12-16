@@ -1,0 +1,1981 @@
+{
+  "inputs": {
+    "src/actions.ts": {
+      "bytes": 766401,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/index.js",
+          "kind": "import-statement",
+          "original": "@hatch/space-sdk"
+        },
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/execution.ts",
+          "kind": "import-statement",
+          "original": "./execution"
+        },
+        {
+          "path": "src/auth.ts",
+          "kind": "import-statement",
+          "original": "./auth"
+        },
+        {
+          "path": "src/bridgeAuth.ts",
+          "kind": "import-statement",
+          "original": "./bridgeAuth"
+        },
+        {
+          "path": "src/marketdata.ts",
+          "kind": "import-statement",
+          "original": "./marketdata"
+        },
+        {
+          "path": "src/instruments.ts",
+          "kind": "import-statement",
+          "original": "./instruments"
+        },
+        {
+          "path": "src/provenance.ts",
+          "kind": "import-statement",
+          "original": "./provenance"
+        },
+        {
+          "path": "src/validation.ts",
+          "kind": "import-statement",
+          "original": "./validation"
+        },
+        {
+          "path": "src/learning.ts",
+          "kind": "import-statement",
+          "original": "./learning"
+        },
+        {
+          "path": "src/vault.ts",
+          "kind": "import-statement",
+          "original": "./vault"
+        },
+        {
+          "path": "src/broker.ts",
+          "kind": "import-statement",
+          "original": "./broker"
+        },
+        {
+          "path": "src/mutation-service.ts",
+          "kind": "import-statement",
+          "original": "./mutation-service"
+        },
+        {
+          "path": "src/freeze.ts",
+          "kind": "import-statement",
+          "original": "./freeze"
+        },
+        {
+          "path": "src/freezeAuthority.ts",
+          "kind": "import-statement",
+          "original": "./freezeAuthority"
+        },
+        {
+          "path": "src/authorityConfig.ts",
+          "kind": "import-statement",
+          "original": "./authorityConfig"
+        },
+        {
+          "path": "src/killSwitch.ts",
+          "kind": "import-statement",
+          "original": "./killSwitch"
+        },
+        {
+          "path": "src/trialProtocol.ts",
+          "kind": "import-statement",
+          "original": "./trialProtocol"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        },
+        {
+          "path": "src/permissionVerify.ts",
+          "kind": "import-statement",
+          "original": "./permissionVerify"
+        },
+        {
+          "path": "src/section25Handlers.ts",
+          "kind": "import-statement",
+          "original": "./section25Handlers"
+        },
+        {
+          "path": "src/auditAnchor.ts",
+          "kind": "import-statement",
+          "original": "./auditAnchor"
+        },
+        {
+          "path": "src/securityMode.ts",
+          "kind": "import-statement",
+          "original": "./securityMode"
+        },
+        {
+          "path": "src/auditBackup.ts",
+          "kind": "import-statement",
+          "original": "./auditBackup"
+        },
+        {
+          "path": "src/execution.ts",
+          "kind": "import-statement",
+          "original": "./execution"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/schema.ts": {
+      "bytes": 48005,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm/sqlite-core"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/learning.ts": {
+      "bytes": 28902,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/instruments.ts",
+          "kind": "import-statement",
+          "original": "./instruments"
+        },
+        {
+          "path": "src/freeze.ts",
+          "kind": "import-statement",
+          "original": "./freeze"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/instruments.ts": {
+      "bytes": 13566,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/bridgeAuth.ts": {
+      "bytes": 28951,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "src/callerProof.ts",
+          "kind": "import-statement",
+          "original": "./callerProof"
+        },
+        {
+          "path": "src/bridgeCanonical.ts",
+          "kind": "import-statement",
+          "original": "./bridgeCanonical"
+        },
+        {
+          "path": "src/bridgeCanonical.ts",
+          "kind": "import-statement",
+          "original": "./bridgeCanonical"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/execution.ts",
+          "kind": "import-statement",
+          "original": "./execution"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/vault.ts": {
+      "bytes": 6576,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/freeze.ts": {
+      "bytes": 107709,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        },
+        {
+          "path": "src/auth.ts",
+          "kind": "import-statement",
+          "original": "./auth"
+        },
+        {
+          "path": "src/authorityConfig.ts",
+          "kind": "import-statement",
+          "original": "./authorityConfig"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/trialProtocol.ts": {
+      "bytes": 11784,
+      "imports": [
+        {
+          "path": "src/validation.ts",
+          "kind": "import-statement",
+          "original": "./validation"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/freezeAuthority.ts": {
+      "bytes": 120772,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        },
+        {
+          "path": "src/auditAuthority/canonical.ts",
+          "kind": "import-statement",
+          "original": "./auditAuthority/canonical"
+        },
+        {
+          "path": "src/freeze.ts",
+          "kind": "import-statement",
+          "original": "./freeze"
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        },
+        {
+          "path": "src/callerProof.ts",
+          "kind": "import-statement",
+          "original": "./callerProof"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/@hatch/space-sdk/dist/index.js": {
+      "bytes": 5019,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/server-contract.js",
+          "kind": "import-statement",
+          "original": "./server-contract"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/server-contract.js",
+          "kind": "import-statement",
+          "original": "./server-contract"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/refresh.js",
+          "kind": "import-statement",
+          "original": "./refresh"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/verticals.js",
+          "kind": "import-statement",
+          "original": "./verticals"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/saved_products_action.js",
+          "kind": "import-statement",
+          "original": "./saved_products_action"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/verticals.js",
+          "kind": "import-statement",
+          "original": "./verticals"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/saved_product_lists.js",
+          "kind": "import-statement",
+          "original": "./saved_product_lists"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/saved_products_action.js",
+          "kind": "import-statement",
+          "original": "./saved_products_action"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/marketdata.ts": {
+      "bytes": 6004,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/execution.ts": {
+      "bytes": 178331,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/emergencyOutbox.ts",
+          "kind": "import-statement",
+          "original": "./emergencyOutbox"
+        },
+        {
+          "path": "src/auditAnchor.ts",
+          "kind": "import-statement",
+          "original": "./auditAnchor"
+        },
+        {
+          "path": "src/securityMode.ts",
+          "kind": "import-statement",
+          "original": "./securityMode"
+        },
+        {
+          "path": "src/marketdata.ts",
+          "kind": "import-statement",
+          "original": "./marketdata"
+        },
+        {
+          "path": "src/breaker.ts",
+          "kind": "import-statement",
+          "original": "./breaker"
+        },
+        {
+          "path": "src/auth.ts",
+          "kind": "import-statement",
+          "original": "./auth"
+        },
+        {
+          "path": "src/instruments.ts",
+          "kind": "import-statement",
+          "original": "./instruments"
+        },
+        {
+          "path": "src/freeze.ts",
+          "kind": "import-statement",
+          "original": "./freeze"
+        },
+        {
+          "path": "src/callerProof.ts",
+          "kind": "import-statement",
+          "original": "./callerProof"
+        },
+        {
+          "path": "src/mutation-service.ts",
+          "kind": "import-statement",
+          "original": "./mutation-service"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/mutation-service.ts": {
+      "bytes": 279984,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "src/freeze.ts",
+          "kind": "import-statement",
+          "original": "./freeze"
+        },
+        {
+          "path": "src/callerProof.ts",
+          "kind": "import-statement",
+          "original": "./callerProof"
+        },
+        {
+          "path": "src/killSwitch.ts",
+          "kind": "import-statement",
+          "original": "./killSwitch"
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        },
+        {
+          "path": "src/auditAnchor.ts",
+          "kind": "import-statement",
+          "original": "./auditAnchor"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        },
+        {
+          "path": "src/instruments.ts",
+          "kind": "import-statement",
+          "original": "./instruments"
+        },
+        {
+          "path": "src/bridgeCanonical.ts",
+          "kind": "import-statement",
+          "original": "./bridgeCanonical"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/authorityConfig.ts": {
+      "bytes": 23913,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "import-statement",
+          "original": "node:fs",
+          "external": true
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        },
+        {
+          "path": "src/freezeAuthority.ts",
+          "kind": "import-statement",
+          "original": "./freezeAuthority"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/permissionVerify.ts": {
+      "bytes": 12455,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/execution.ts",
+          "kind": "import-statement",
+          "original": "./execution"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/killSwitch.ts": {
+      "bytes": 12439,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/section25Handlers.ts": {
+      "bytes": 15527,
+      "imports": [
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/auditAnchor.ts": {
+      "bytes": 58025,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "import-statement",
+          "original": "node:fs",
+          "external": true
+        },
+        {
+          "path": "path",
+          "kind": "import-statement",
+          "original": "node:path",
+          "external": true
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/auth.ts": {
+      "bytes": 15037,
+      "imports": [
+        {
+          "path": "src/callerProof.ts",
+          "kind": "import-statement",
+          "original": "./callerProof"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/validation.ts": {
+      "bytes": 36796,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/broker.ts": {
+      "bytes": 7484,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/securityMode.ts": {
+      "bytes": 8845,
+      "imports": [
+        {
+          "path": "src/auditAnchor.ts",
+          "kind": "import-statement",
+          "original": "./auditAnchor"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/ledgerVerify.ts": {
+      "bytes": 87051,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/freeze.ts",
+          "kind": "import-statement",
+          "original": "./freeze"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/auditBackup.ts": {
+      "bytes": 19683,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "fs",
+          "kind": "import-statement",
+          "original": "node:fs",
+          "external": true
+        },
+        {
+          "path": "src/auditAnchor.ts",
+          "kind": "import-statement",
+          "original": "./auditAnchor"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/provenance.ts": {
+      "bytes": 10035,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/auditHash.ts": {
+      "bytes": 1289,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "src/callerProof.ts": {
+      "bytes": 51964,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "src/auth.ts",
+          "kind": "import-statement",
+          "original": "./auth"
+        },
+        {
+          "path": "src/bridgeCanonical.ts",
+          "kind": "import-statement",
+          "original": "./bridgeCanonical"
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/unique-constraint.js": {
+      "bytes": 1312,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.utils.js",
+          "kind": "import-statement",
+          "original": "../table.utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/foreign-keys.js": {
+      "bytes": 1917,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.utils.js",
+          "kind": "import-statement",
+          "original": "../table.utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/table.js": {
+      "bytes": 1836,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.js",
+          "kind": "import-statement",
+          "original": "../table.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/all.js",
+          "kind": "import-statement",
+          "original": "./columns/all.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/breaker.ts": {
+      "bytes": 10345,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "src/emergencyOutbox.ts": {
+      "bytes": 7344,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "src/schema.ts",
+          "kind": "import-statement",
+          "original": "./schema"
+        },
+        {
+          "path": "src/ledgerVerify.ts",
+          "kind": "import-statement",
+          "original": "./ledgerVerify"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/bridgeCanonical.ts": {
+      "bytes": 3946,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        },
+        {
+          "path": "src/auditHash.ts",
+          "kind": "import-statement",
+          "original": "./auditHash"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/entity.js": {
+      "bytes": 867,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/@hatch/space-sdk/dist/saved_products_action.js": {
+      "bytes": 15088,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/index.js",
+          "kind": "import-statement",
+          "original": "drizzle-orm"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/saved_product_lists.js",
+          "kind": "import-statement",
+          "original": "./saved_product_lists"
+        },
+        {
+          "path": "../../../repo/node_modules/@hatch/space-sdk/dist/server-contract.js",
+          "kind": "import-statement",
+          "original": "./server-contract"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/@hatch/space-sdk/dist/server-contract.js": {
+      "bytes": 4743,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/index.js",
+          "kind": "import-statement",
+          "original": "zod"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/@hatch/space-sdk/dist/saved_product_lists.js": {
+      "bytes": 4095,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/subquery.js": {
+      "bytes": 524,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "./entity.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sql/sql.js": {
+      "bytes": 12420,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/pg-core/columns/enum.js",
+          "kind": "import-statement",
+          "original": "../pg-core/columns/enum.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/subquery.js",
+          "kind": "import-statement",
+          "original": "../subquery.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/tracing.js",
+          "kind": "import-statement",
+          "original": "../tracing.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/view-common.js",
+          "kind": "import-statement",
+          "original": "../view-common.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/column.js",
+          "kind": "import-statement",
+          "original": "../column.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.js",
+          "kind": "import-statement",
+          "original": "../table.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/utils.js": {
+      "bytes": 5906,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/column.js",
+          "kind": "import-statement",
+          "original": "./column.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "./entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sql/sql.js",
+          "kind": "import-statement",
+          "original": "./sql/sql.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/subquery.js",
+          "kind": "import-statement",
+          "original": "./subquery.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.js",
+          "kind": "import-statement",
+          "original": "./table.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/view-common.js",
+          "kind": "import-statement",
+          "original": "./view-common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/view-common.js": {
+      "bytes": 129,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/table.js": {
+      "bytes": 1973,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "./entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.utils.js",
+          "kind": "import-statement",
+          "original": "./table.utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/all.js": {
+      "bytes": 419,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/blob.js",
+          "kind": "import-statement",
+          "original": "./blob.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/custom.js",
+          "kind": "import-statement",
+          "original": "./custom.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/integer.js",
+          "kind": "import-statement",
+          "original": "./integer.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/numeric.js",
+          "kind": "import-statement",
+          "original": "./numeric.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/real.js",
+          "kind": "import-statement",
+          "original": "./real.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/text.js",
+          "kind": "import-statement",
+          "original": "./text.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/table.utils.js": {
+      "bytes": 109,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/integer.js": {
+      "bytes": 3426,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sql/sql.js",
+          "kind": "import-statement",
+          "original": "../../sql/sql.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/custom.js": {
+      "bytes": 1564,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/real.js": {
+      "bytes": 640,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/text.js": {
+      "bytes": 1722,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/blob.js": {
+      "bytes": 2921,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js": {
+      "bytes": 1688,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/column-builder.js",
+          "kind": "import-statement",
+          "original": "../../column-builder.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/column.js",
+          "kind": "import-statement",
+          "original": "../../column.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/foreign-keys.js",
+          "kind": "import-statement",
+          "original": "../foreign-keys.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/unique-constraint.js",
+          "kind": "import-statement",
+          "original": "../unique-constraint.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/numeric.js": {
+      "bytes": 2265,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/utils.js",
+          "kind": "import-statement",
+          "original": "../../utils.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/column.js": {
+      "bytes": 1311,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "./entity.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/column-builder.js": {
+      "bytes": 3179,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "./entity.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "src/auditAuthority/canonical.ts": {
+      "bytes": 12986,
+      "imports": [
+        {
+          "path": "crypto",
+          "kind": "import-statement",
+          "original": "node:crypto",
+          "external": true
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/index.js": {
+      "bytes": 121,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/external.js",
+          "kind": "import-statement",
+          "original": "./v4/classic/external.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/external.js",
+          "kind": "import-statement",
+          "original": "./v4/classic/external.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/tracing.js": {
+      "bytes": 898,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/tracing-utils.js",
+          "kind": "import-statement",
+          "original": "./tracing-utils.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/version.js",
+          "kind": "import-statement",
+          "original": "./version.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/pg-core/columns/enum.js": {
+      "bytes": 2494,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/pg-core/columns/common.js",
+          "kind": "import-statement",
+          "original": "./common.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sql/expressions/select.js": {
+      "bytes": 203,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sql/sql.js",
+          "kind": "import-statement",
+          "original": "../sql.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/sql/expressions/conditions.js": {
+      "bytes": 4573,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/column.js",
+          "kind": "import-statement",
+          "original": "../../column.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/entity.js",
+          "kind": "import-statement",
+          "original": "../../entity.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/table.js",
+          "kind": "import-statement",
+          "original": "../../table.js"
+        },
+        {
+          "path": "../../../repo/node_modules/drizzle-orm/sql/sql.js",
+          "kind": "import-statement",
+          "original": "../sql.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/tracing-utils.js": {
+      "bytes": 113,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/drizzle-orm/version.js": {
+      "bytes": 150,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/index.js": {
+      "bytes": 594,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/core.js",
+          "kind": "import-statement",
+          "original": "./core.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/parse.js",
+          "kind": "import-statement",
+          "original": "./parse.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/errors.js",
+          "kind": "import-statement",
+          "original": "./errors.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/schemas.js",
+          "kind": "import-statement",
+          "original": "./schemas.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/checks.js",
+          "kind": "import-statement",
+          "original": "./checks.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/versions.js",
+          "kind": "import-statement",
+          "original": "./versions.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/regexes.js",
+          "kind": "import-statement",
+          "original": "./regexes.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/locales/index.js",
+          "kind": "import-statement",
+          "original": "../locales/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/registries.js",
+          "kind": "import-statement",
+          "original": "./registries.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/doc.js",
+          "kind": "import-statement",
+          "original": "./doc.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/api.js",
+          "kind": "import-statement",
+          "original": "./api.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/to-json-schema.js",
+          "kind": "import-statement",
+          "original": "./to-json-schema.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/json-schema-processors.js",
+          "kind": "import-statement",
+          "original": "./json-schema-processors.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/json-schema-generator.js",
+          "kind": "import-statement",
+          "original": "./json-schema-generator.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/json-schema.js",
+          "kind": "import-statement",
+          "original": "./json-schema.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/classic/schemas.js": {
+      "bytes": 51378,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/json-schema-processors.js",
+          "kind": "import-statement",
+          "original": "../core/json-schema-processors.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/to-json-schema.js",
+          "kind": "import-statement",
+          "original": "../core/to-json-schema.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/checks.js",
+          "kind": "import-statement",
+          "original": "./checks.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/iso.js",
+          "kind": "import-statement",
+          "original": "./iso.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/parse.js",
+          "kind": "import-statement",
+          "original": "./parse.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/classic/errors.js": {
+      "bytes": 1609,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "../core/util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/classic/parse.js": {
+      "bytes": 997,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/errors.js",
+          "kind": "import-statement",
+          "original": "./errors.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/classic/checks.js": {
+      "bytes": 663,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/json-schema-processors.js": {
+      "bytes": 20716,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/to-json-schema.js",
+          "kind": "import-statement",
+          "original": "./to-json-schema.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/classic/iso.js": {
+      "bytes": 1151,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/index.js",
+          "kind": "import-statement",
+          "original": "../core/index.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/classic/schemas.js",
+          "kind": "import-statement",
+          "original": "./schemas.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/util.js": {
+      "bytes": 22018,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/core.js",
+          "kind": "import-statement",
+          "original": "./core.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/parse.js": {
+      "bytes": 4444,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/core.js",
+          "kind": "import-statement",
+          "original": "./core.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/errors.js",
+          "kind": "import-statement",
+          "original": "./errors.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/regexes.js": {
+      "bytes": 9078,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/api.js": {
+      "bytes": 28054,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/checks.js",
+          "kind": "import-statement",
+          "original": "./checks.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/registries.js",
+          "kind": "import-statement",
+          "original": "./registries.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/schemas.js",
+          "kind": "import-statement",
+          "original": "./schemas.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/doc.js": {
+      "bytes": 1088,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/errors.js": {
+      "bytes": 6413,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/core.js",
+          "kind": "import-statement",
+          "original": "./core.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/schemas.js": {
+      "bytes": 83322,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/checks.js",
+          "kind": "import-statement",
+          "original": "./checks.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/core.js",
+          "kind": "import-statement",
+          "original": "./core.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/doc.js",
+          "kind": "import-statement",
+          "original": "./doc.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/parse.js",
+          "kind": "import-statement",
+          "original": "./parse.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/regexes.js",
+          "kind": "import-statement",
+          "original": "./regexes.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/versions.js",
+          "kind": "import-statement",
+          "original": "./versions.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/versions.js": {
+      "bytes": 70,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/to-json-schema.js": {
+      "bytes": 17006,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/registries.js",
+          "kind": "import-statement",
+          "original": "./registries.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/core.js": {
+      "bytes": 2578,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/registries.js": {
+      "bytes": 1512,
+      "imports": [
+      ],
+      "format": "esm"
+    },
+    "../../../repo/node_modules/zod/v4/core/checks.js": {
+      "bytes": 20005,
+      "imports": [
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/core.js",
+          "kind": "import-statement",
+          "original": "./core.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/regexes.js",
+          "kind": "import-statement",
+          "original": "./regexes.js"
+        },
+        {
+          "path": "../../../repo/node_modules/zod/v4/core/util.js",
+          "kind": "import-statement",
+          "original": "./util.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "./actions.js": {
+      "bytes": 1350474,
+      "inputs": {
+        "../../../repo/node_modules/zod/v4/core/core.js": {
+          "bytesInOutput": 1935
+        },
+        "../../../repo/node_modules/zod/v4/core/util.js": {
+          "bytesInOutput": 11299
+        },
+        "../../../repo/node_modules/zod/v4/core/errors.js": {
+          "bytesInOutput": 2255
+        },
+        "../../../repo/node_modules/zod/v4/core/parse.js": {
+          "bytesInOutput": 3182
+        },
+        "../../../repo/node_modules/zod/v4/core/regexes.js": {
+          "bytesInOutput": 3348
+        },
+        "../../../repo/node_modules/zod/v4/core/checks.js": {
+          "bytesInOutput": 11644
+        },
+        "../../../repo/node_modules/zod/v4/core/doc.js": {
+          "bytesInOutput": 915
+        },
+        "../../../repo/node_modules/zod/v4/core/versions.js": {
+          "bytesInOutput": 54
+        },
+        "../../../repo/node_modules/zod/v4/core/schemas.js": {
+          "bytesInOutput": 45170
+        },
+        "../../../repo/node_modules/zod/v4/core/registries.js": {
+          "bytesInOutput": 1210
+        },
+        "../../../repo/node_modules/zod/v4/core/api.js": {
+          "bytesInOutput": 9484
+        },
+        "../../../repo/node_modules/zod/v4/core/to-json-schema.js": {
+          "bytesInOutput": 11277
+        },
+        "../../../repo/node_modules/zod/v4/core/json-schema-processors.js": {
+          "bytesInOutput": 10569
+        },
+        "../../../repo/node_modules/zod/v4/core/index.js": {
+          "bytesInOutput": 0
+        },
+        "../../../repo/node_modules/zod/v4/classic/checks.js": {
+          "bytesInOutput": 0
+        },
+        "../../../repo/node_modules/zod/v4/classic/iso.js": {
+          "bytesInOutput": 900
+        },
+        "../../../repo/node_modules/zod/v4/classic/errors.js": {
+          "bytesInOutput": 808
+        },
+        "../../../repo/node_modules/zod/v4/classic/parse.js": {
+          "bytesInOutput": 728
+        },
+        "../../../repo/node_modules/zod/v4/classic/schemas.js": {
+          "bytesInOutput": 26129
+        },
+        "../../../repo/node_modules/zod/index.js": {
+          "bytesInOutput": 0
+        },
+        "../../../repo/node_modules/@hatch/space-sdk/dist/server-contract.js": {
+          "bytesInOutput": 490
+        },
+        "../../../repo/node_modules/drizzle-orm/entity.js": {
+          "bytesInOutput": 766
+        },
+        "../../../repo/node_modules/drizzle-orm/column.js": {
+          "bytesInOutput": 1205
+        },
+        "../../../repo/node_modules/drizzle-orm/column-builder.js": {
+          "bytesInOutput": 1121
+        },
+        "../../../repo/node_modules/drizzle-orm/table.utils.js": {
+          "bytesInOutput": 44
+        },
+        "../../../repo/node_modules/drizzle-orm/tracing-utils.js": {
+          "bytesInOutput": 53
+        },
+        "../../../repo/node_modules/drizzle-orm/pg-core/columns/enum.js": {
+          "bytesInOutput": 173
+        },
+        "../../../repo/node_modules/drizzle-orm/subquery.js": {
+          "bytesInOutput": 260
+        },
+        "../../../repo/node_modules/drizzle-orm/version.js": {
+          "bytesInOutput": 25
+        },
+        "../../../repo/node_modules/drizzle-orm/tracing.js": {
+          "bytesInOutput": 591
+        },
+        "../../../repo/node_modules/drizzle-orm/view-common.js": {
+          "bytesInOutput": 59
+        },
+        "../../../repo/node_modules/drizzle-orm/table.js": {
+          "bytesInOutput": 972
+        },
+        "../../../repo/node_modules/drizzle-orm/sql/sql.js": {
+          "bytesInOutput": 10409
+        },
+        "../../../repo/node_modules/drizzle-orm/utils.js": {
+          "bytesInOutput": 237
+        },
+        "../../../repo/node_modules/drizzle-orm/sql/expressions/conditions.js": {
+          "bytesInOutput": 1240
+        },
+        "../../../repo/node_modules/drizzle-orm/sql/expressions/select.js": {
+          "bytesInOutput": 110
+        },
+        "../../../repo/node_modules/@hatch/space-sdk/dist/saved_product_lists.js": {
+          "bytesInOutput": 2057
+        },
+        "../../../repo/node_modules/@hatch/space-sdk/dist/saved_products_action.js": {
+          "bytesInOutput": 11451
+        },
+        "../../../repo/node_modules/@hatch/space-sdk/dist/index.js": {
+          "bytesInOutput": 93
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/foreign-keys.js": {
+          "bytesInOutput": 1341
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/unique-constraint.js": {
+          "bytesInOutput": 103
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/common.js": {
+          "bytesInOutput": 1328
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/blob.js": {
+          "bytesInOutput": 2490
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/custom.js": {
+          "bytesInOutput": 1226
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/integer.js": {
+          "bytesInOutput": 2681
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/numeric.js": {
+          "bytesInOutput": 1799
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/real.js": {
+          "bytesInOutput": 425
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/text.js": {
+          "bytesInOutput": 1354
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/columns/all.js": {
+          "bytesInOutput": 136
+        },
+        "../../../repo/node_modules/drizzle-orm/sqlite-core/table.js": {
+          "bytesInOutput": 1293
+        },
+        "src/schema.ts": {
+          "bytesInOutput": 36117
+        },
+        "src/auditHash.ts": {
+          "bytesInOutput": 344
+        },
+        "src/bridgeCanonical.ts": {
+          "bytesInOutput": 1683
+        },
+        "src/callerProof.ts": {
+          "bytesInOutput": 20211
+        },
+        "src/auth.ts": {
+          "bytesInOutput": 3439
+        },
+        "src/auditAuthority/canonical.ts": {
+          "bytesInOutput": 1775
+        },
+        "src/freezeAuthority.ts": {
+          "bytesInOutput": 32641
+        },
+        "src/authorityConfig.ts": {
+          "bytesInOutput": 11061
+        },
+        "src/freeze.ts": {
+          "bytesInOutput": 52563
+        },
+        "src/ledgerVerify.ts": {
+          "bytesInOutput": 46104
+        },
+        "src/emergencyOutbox.ts": {
+          "bytesInOutput": 1834
+        },
+        "src/auditAnchor.ts": {
+          "bytesInOutput": 24651
+        },
+        "src/securityMode.ts": {
+          "bytesInOutput": 1046
+        },
+        "src/marketdata.ts": {
+          "bytesInOutput": 1931
+        },
+        "src/breaker.ts": {
+          "bytesInOutput": 4344
+        },
+        "src/instruments.ts": {
+          "bytesInOutput": 7335
+        },
+        "src/killSwitch.ts": {
+          "bytesInOutput": 4668
+        },
+        "src/mutation-service.ts": {
+          "bytesInOutput": 163915
+        },
+        "src/execution.ts": {
+          "bytesInOutput": 97959
+        },
+        "src/bridgeAuth.ts": {
+          "bytesInOutput": 7926
+        },
+        "src/provenance.ts": {
+          "bytesInOutput": 3904
+        },
+        "src/validation.ts": {
+          "bytesInOutput": 10608
+        },
+        "src/learning.ts": {
+          "bytesInOutput": 20011
+        },
+        "src/vault.ts": {
+          "bytesInOutput": 1859
+        },
+        "src/broker.ts": {
+          "bytesInOutput": 3863
+        },
+        "src/trialProtocol.ts": {
+          "bytesInOutput": 6064
+        },
+        "src/permissionVerify.ts": {
+          "bytesInOutput": 2379
+        },
+        "src/section25Handlers.ts": {
+          "bytesInOutput": 5939
+        },
+        "src/auditBackup.ts": {
+          "bytesInOutput": 8675
+        },
+        "src/actions.ts": {
+          "bytesInOutput": 575311
+        }
+      },
+      "imports": [
+      ],
+      "exports": [
+        "Actions",
+        "metricsFromPnls",
+        "queueBrokerOrder",
+        "runCouncil",
+        "runMemeCouncil"
+      ],
+      "entryPoint": "src/actions.ts"
+    }
+  }
+}
