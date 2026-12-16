@@ -1,0 +1,23 @@
+# JARVIS 3.0 — Phase 2 baseline hygiene.
+# The database holds credentials and live paper-trading state: NEVER commit it.
+app.db
+app.db-shm
+app.db-wal
+# Dependencies, caches and build outputs are reproducible from source.
+node_modules/
+.bun-cache/
+.space-build/
+.space-build-cvm/
+client/dist/
+client/dist-cvm/
+audits/
+.harness/
+.xmds-icon
+
+# Disposable test scratch DBs (section25-handlers harness) — never commit.
+s25-scratch/
+tests/.tmp-s27-*/
+tests/.s27-caller-tmp-*/
+tests/.s27-scratch/
+
+.s27-reconcile-*/

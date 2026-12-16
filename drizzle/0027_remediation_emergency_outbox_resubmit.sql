@@ -1,0 +1,25 @@
+-- Migration 0027 — Remediation Section 17 Task B: record the exact
+-- authority-submission parameters on the emergency outbox row.
+--
+-- BUG FOUND BY THE §17-B TESTS (E-02b): reconciliation re-fetched the
+-- authority head on every attempt and submitted with THAT as prevHash.
+-- After an acknowledgement was lost, the event itself was already the
+-- authority head — so the retry submitted a DIFFERENT prevHash for the
+-- same eventId, and the authority (correctly, per its continuity
+-- enforcement) rejected it with 409 "duplicate eventId with different
+-- content". The retry could never succeed: the lost ack was
+-- unrecoverable by design.
+--
+-- FIX: before the first authority submission of a row, reconciliation
+-- records the exact prevHash and clientTs it is about to send
+-- (submitted_prev_hash / submitted_client_ts). A retry reuses the
+-- recorded values, reproducing the original submission byte-for-byte,
+-- so the authority returns the original receipt (duplicate:true).
+-- When nothing was recorded yet (first attempt, or an attempt that
+-- failed before submitting), the head is fetched fresh. Head-of-line
+-- ordering guarantees the recorded prevHash is still the authority
+-- head at retry time: no later event is submitted while this row is
+-- pending, so the head cannot have moved past it.
+ALTER TABLE emergency_outbox ADD COLUMN submitted_prev_hash TEXT;
+--> statement-breakpoint
+ALTER TABLE emergency_outbox ADD COLUMN submitted_client_ts TEXT;

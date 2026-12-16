@@ -1,0 +1,26 @@
+-- Section 24 (TOCTOU + executeEntry migration): delete the interim
+-- atomic entry triggers from migration 0029.
+--
+-- Migration 0029 created `pos_frz` / `mpos_frz` as the interim atomic
+-- backstop for executeEntry while it was NOT routed through the
+-- MutationService. Section 24 migrates executeEntry into
+-- MutationService.executeMutation, where the freeze decision, the
+-- insertion-boundary re-checks, the position insert and the
+-- execution-request commit are one BEGIN IMMEDIATE transaction — so
+-- the triggers are no longer the enforcement and are deleted here.
+--
+-- This closes REG-S23-1: a partial replay of migration 0023 rebuilds
+-- `positions` / `meme_positions`, which drops any trigger on those
+-- tables. While enforcement depended on `pos_frz` / `mpos_frz`, such
+-- a replay silently removed the entry backstop (the §23 suite's
+-- S16-D-16 failed on exactly that). With the triggers deleted and
+-- enforcement in-transaction, a 0023 replay drops nothing the entry
+-- path depends on: the trigger inventory no longer lists them, and
+-- entries are still refused while frozen (proven by the §24 suite,
+-- S24-04). `freeze_state_guard` (on `freeze_state`, never rebuilt by
+-- 0023) is untouched.
+--
+-- Replay-safe: DROP TRIGGER IF EXISTS.
+DROP TRIGGER IF EXISTS `pos_frz`;
+--> statement-breakpoint
+DROP TRIGGER IF EXISTS `mpos_frz`;

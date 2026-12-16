@@ -1,0 +1,237 @@
+{
+ "version": "7",
+ "dialect": "sqlite",
+ "entries": [
+  {
+   "idx": 0,
+   "version": "6",
+   "when": 1796727866182,
+   "tag": "0001_initial",
+   "breakpoints": true
+  },
+  {
+   "idx": 1,
+   "version": "6",
+   "when": 1796727866182,
+   "tag": "0002_trading_platform_tables",
+   "breakpoints": true
+  },
+  {
+   "idx": 2,
+   "version": "6",
+   "when": 1796730143751,
+   "tag": "0003_backtest_risk_and_performance_tables",
+   "breakpoints": true
+  },
+  {
+   "idx": 3,
+   "version": "6",
+   "when": 1796730432261,
+   "tag": "0004_team_decisions_table",
+   "breakpoints": true
+  },
+  {
+   "idx": 4,
+   "version": "6",
+   "when": 1796731439719,
+   "tag": "0005_ai_brains_walkforward_optimizer_volatility_risk_and_paper_trial",
+   "breakpoints": true
+  },
+  {
+   "idx": 5,
+   "version": "6",
+   "when": 1796741574339,
+   "tag": "0006_query_indexes",
+   "breakpoints": true
+  },
+  {
+   "idx": 6,
+   "version": "6",
+   "when": 1796748500422,
+   "tag": "0007_fundednext_mt5_broker_bridge",
+   "breakpoints": true
+  },
+  {
+   "idx": 7,
+   "version": "6",
+   "when": 1796749576810,
+   "tag": "0008_agent_group_chat_messages",
+   "breakpoints": true
+  },
+  {
+   "idx": 8,
+   "version": "6",
+   "when": 1796754956063,
+   "tag": "0009_meme_portfolio_separate_tables",
+   "breakpoints": true
+  },
+  {
+   "idx": 9,
+   "version": "6",
+   "when": 1796755466869,
+   "tag": "0010_meme_chat_messages_separate_table",
+   "breakpoints": true
+  },
+  {
+   "idx": 10,
+   "version": "6",
+   "when": 1796755888175,
+   "tag": "0011_meme_ai_decisions_table",
+   "breakpoints": true
+  },
+  {
+   "idx": 11,
+   "version": "6",
+   "when": 1796756968954,
+   "tag": "0012_meme_positions_token_address",
+   "breakpoints": true
+  },
+  {
+   "idx": 12,
+   "version": "6",
+   "when": 1796758628969,
+   "tag": "0013_widget_placements_per_instance_server_choice",
+   "breakpoints": true
+  },
+  {
+   "idx": 13,
+   "version": "6",
+   "when": 1796760803610,
+   "tag": "0014_agent_learning_lessons",
+   "breakpoints": true
+  },
+  {
+   "idx": 14,
+   "version": "6",
+   "when": 1796761698017,
+   "tag": "0015_setup_scorecards_and_meme_virality_signals",
+   "breakpoints": true
+  },
+  {
+   "idx": 15,
+   "version": "6",
+   "when": 1796800000000,
+   "tag": "0016_remediation_exposure_audit_settlement",
+   "breakpoints": true
+  },
+  {
+   "idx": 16,
+   "version": "6",
+   "when": 1796835019764,
+   "tag": "0017_remediation_market_sizing_breaker_provenance",
+   "breakpoints": true
+  },
+  {
+   "idx": 17,
+   "version": "6",
+   "when": 1796835725214,
+   "tag": "0018_remediation_validation_manifests",
+   "breakpoints": true
+  },
+  {
+   "idx": 18,
+   "version": "6",
+   "when": 1796836021916,
+   "tag": "0019_remediation_learning_outbox",
+   "breakpoints": true
+  },
+  {
+   "idx": 19,
+   "version": "6",
+   "when": 1796836194214,
+   "tag": "0020_remediation_credential_refs",
+   "breakpoints": true
+  },
+  {
+   "idx": 20,
+   "version": "6",
+   "when": 1796836540393,
+   "tag": "0021_remediation_trial_protocol",
+   "breakpoints": true
+  },
+  {
+   "idx": 21,
+   "version": "6",
+   "when": 1796842790121,
+   "tag": "0022_remediation_virality_spawn_binding",
+   "breakpoints": true
+  },
+  {
+   "idx": 22,
+   "version": "6",
+   "when": 1796842976483,
+   "tag": "0023_remediation_db_invariants",
+   "breakpoints": true
+  },
+  {
+   "idx": 23,
+   "version": "6",
+   "when": 1796846814672,
+   "tag": "0024_remediation_permission_authority",
+   "breakpoints": true
+  },
+  {
+   "idx": 24,
+   "version": "6",
+   "when": 1796894769770,
+   "tag": "0025_section17_bridge_auth",
+   "breakpoints": true
+  },
+  {
+   "idx": 25,
+   "version": "6",
+   "when": 1796896589330,
+   "tag": "0026_remediation_emergency_outbox",
+   "breakpoints": true
+  },
+  {
+   "idx": 26,
+   "version": "6",
+   "when": 1796896589330,
+   "tag": "0027_remediation_emergency_outbox_resubmit",
+   "breakpoints": true
+  },
+  {
+   "idx": 27,
+   "version": "6",
+   "when": 1796900000000,
+   "tag": "0028_section19_mutation_service",
+   "breakpoints": true
+  },
+  {
+   "idx": 28,
+   "version": "6",
+   "when": 1796912241930,
+   "tag": "0029_section23_freeze",
+   "breakpoints": true
+  },
+  {
+   "idx": 29,
+   "version": "6",
+   "when": 1796915000000,
+   "tag": "0030_section24_drop_entry_triggers",
+   "breakpoints": true
+  },
+  {
+   "idx": 30,
+   "version": "6",
+   "when": 1796920000000,
+   "tag": "0031_section25_authority_checkpoint",
+   "breakpoints": true
+  },
+  {
+   "idx": 31,
+   "version": "6",
+   "when": 1796925000000,
+   "tag": "0032_section27_authority_genesis",
+   "breakpoints": true
+  },
+  {
+   "idx": 32,
+   "version": "6",
+   "when": 1797016455000,
+   "tag": "0033_section27_reconcile_quarantine",
+   "breakpoints": true
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "description": "A Forex paper trading platform where the user adds trading agents that trade 24/7, with a terminal-like front end.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Trading Platform",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "trading-platform",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ],
+  "widgets": [
+    {
+      "id": "account",
+      "name": "Trading Platform",
+      "refreshMinutes": 5
+    },
+    {
+      "id": "meme",
+      "name": "Meme Server",
+      "refreshMinutes": 5
+    }
+  ]
+}
